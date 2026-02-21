@@ -134,7 +134,7 @@
                         <div class="w-12 h-12 bg-sky-100 rounded-xl flex items-center justify-center text-xl mr-4">🤖</div>
                         <div>
                             <h4 class="font-bold text-slate-800">Telegram Бот</h4>
-                            <p class="text-sm text-sky-600 font-bold">@dignity_online_bot</p>
+                            <p class="text-sm text-sky-600 font-bold">@unhook_break_bot</p>
                         </div>
                     </a>
                 </div>
